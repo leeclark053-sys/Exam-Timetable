@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <meta name="theme-color" content="#fff8ef"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-title" content="Char’s Exam’s"/>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <title>Char’s Exam’s</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="app">
+    <section class="screen active" id="home">
+      <header class="hero">
+        <button class="icon-btn" aria-label="Menu">☰</button>
+        <div>
+          <p class="script greeting" id="greeting">Good morning, Char! ♡</p>
+          <h1 class="brand">Char’s Exam’s</h1>
+          <p class="tagline">Prepare. Believe. Achieve.</p>
+        </div>
+      </header>
+
+      <section class="encourage-card">
+        <p class="mini">Keep going, you’ve got this!</p>
+        <p class="quote" id="dailyQuote">Every small step today leads to a big success tomorrow.</p>
+        <div class="swirl">♡</div>
+      </section>
+
+      <section class="overview">
+        <h2>Exams overview</h2>
+        <div class="stats-grid">
+          <div class="stat"><strong id="examsLeft">0</strong><span>Exams left</span></div>
+          <div class="stat"><strong id="daysToGo">0</strong><span>Days to go</span></div>
+          <div class="stat"><strong id="progressPct">0%</strong><span>Progress</span></div>
+        </div>
+      </section>
+
+      <section class="progress-card">
+        <div class="ring" id="ring">
+          <div><span>Progress</span><strong id="ringPct">0%</strong><small>♡</small></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="screen" id="timetable">
+      <header class="page-head">
+        <button class="icon-btn" aria-label="Menu">☰</button>
+        <h1 class="script">Timetable</h1>
+        <button class="icon-btn" aria-label="Calendar">□</button>
+      </header>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="morning">Morning</button>
+        <button class="filter" data-filter="afternoon">Afternoon</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+
+      <section class="exam-list" id="examList"></section>
+
+      <p class="bottom-note script">You’re doing better than you think you are. ♡</p>
+    </section>
+
+    <section class="screen" id="motivation">
+      <header class="page-head">
+        <button class="icon-btn" aria-label="Menu">☰</button>
+        <h1 class="script">Motivation</h1>
+        <button class="icon-btn" aria-label="Favourite">♡</button>
+      </header>
+
+      <section class="motivation-card">
+        <div class="heart">♡</div>
+        <p id="bigMotivation">Believe in yourself a little more every day.</p>
+        <div class="swirl">♡</div>
+      </section>
+
+      <section class="reminder-card">
+        <p class="mini">Daily reminder</p>
+        <p>Discipline today, freedom tomorrow. ♡</p>
+      </section>
+
+      <section class="reminder-card">
+        <p class="mini">Before an exam</p>
+        <p>Breathe. Read the question twice. Start with what you know.</p>
+      </section>
+    </section>
+
+    <section class="screen" id="stats">
+      <header class="page-head">
+        <button class="icon-btn" aria-label="Menu">☰</button>
+        <h1 class="script">Your Progress</h1>
+        <button class="icon-btn" aria-label="Share">↗</button>
+      </header>
+
+      <section class="stats-grid wide">
+        <div class="stat"><strong id="statsExamsLeft">0</strong><span>Exams left</span></div>
+        <div class="stat"><strong id="statsDaysToGo">0</strong><span>Days to go</span></div>
+        <div class="stat"><strong id="statsProgress">0%</strong><span>Progress</span></div>
+      </section>
+
+      <section class="chart-card">
+        <h2>Progress overview</h2>
+        <div class="chart">
+          <div class="bar" style="height:20%"></div>
+          <div class="bar" style="height:35%"></div>
+          <div class="bar" style="height:45%"></div>
+          <div class="bar" style="height:63%"></div>
+          <div class="bar" style="height:78%"></div>
+          <div class="bar" style="height:90%"></div>
+        </div>
+      </section>
+
+      <section class="tip-card">
+        <span>☆</span>
+        <p>Consistent progress leads to amazing results. Keep shining! ✨</p>
+      </section>
+    </section>
+
+    <section class="screen" id="settings">
+      <header class="page-head">
+        <button class="icon-btn" aria-label="Menu">☰</button>
+        <h1 class="script">Settings</h1>
+        <button class="icon-btn" aria-label="Heart">♡</button>
+      </header>
+
+      <section class="form-card">
+        <h2>Add exam</h2>
+        <label>Subject <input id="subjectInput" placeholder="e.g. Maths Paper 2"/></label>
+        <label>Date <input id="dateInput" type="date"/></label>
+        <label>Start time <input id="timeInput" type="time"/></label>
+        <label>End time <input id="endInput" type="time"/></label>
+        <label>Room <input id="roomInput" placeholder="e.g. Hall A"/></label>
+        <button id="addExam">Add exam</button>
+      </section>
+
+      <section class="form-card">
+        <h2>App options</h2>
+        <label>Name shown in greeting <input id="nameInput" value="Char"/></label>
+        <button id="saveName" class="soft">Save name</button>
+        <button id="resetDemo" class="danger">Reset demo timetable</button>
+      </section>
+    </section>
+
+    <nav class="nav">
+      <button data-screen="home" class="active"><span>⌂</span>Home</button>
+      <button data-screen="timetable"><span>▦</span>Timetable</button>
+      <button data-screen="motivation"><span>♡</span>Motivation</button>
+      <button data-screen="stats"><span>▥</span>Stats</button>
+      <button data-screen="settings"><span>⚙</span>Settings</button>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

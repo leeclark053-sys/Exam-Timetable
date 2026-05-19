@@ -1,0 +1,68 @@
+@font-face{font-family:ScriptLocal;src:local("Snell Roundhand"),local("Brush Script MT"),local("Segoe Script");}
+:root{
+  --cream:#fff8ef;--cream2:#f8ecdc;--card:#fffdf8;--pink:#f09aad;--pink2:#ffe2e7;
+  --gold:#c69445;--gold2:#f4d69b;--brown:#3f2e26;--muted:#94735c;--green:#6d9567;
+  --line:#ead8c0;--shadow:0 16px 38px rgba(94,58,25,.12);
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top left,#ffd9c6,transparent 34%),radial-gradient(circle at top right,#ffe6f0,transparent 28%),linear-gradient(180deg,#fff8ef,#f8ecdc);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--brown)}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:linear-gradient(180deg,#fffaf2,#fff7ec);position:relative;padding:18px 18px 98px;box-shadow:0 0 60px rgba(65,35,12,.13)}
+.screen{display:none;animation:fade .22s ease}.screen.active{display:block}
+@keyframes fade{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero{display:flex;gap:14px;align-items:flex-start;padding:10px 0 18px}
+.icon-btn{width:42px;height:42px;border:0;border-radius:15px;background:#fff3df;color:var(--brown);font-size:22px;box-shadow:var(--shadow)}
+.script,.brand,.greeting{font-family:ScriptLocal,"Brush Script MT",cursive;font-weight:400}
+.brand{font-size:48px;line-height:.9;margin:0;color:var(--brown)}
+.greeting{font-size:29px;margin:4px 0 8px;color:#4b3a31}
+.tagline,.mini{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--pink);font-weight:800;margin:8px 0 0}
+.encourage-card,.motivation-card,.reminder-card,.form-card,.chart-card,.tip-card,.progress-card,.overview{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:18px;margin:14px 0;box-shadow:var(--shadow)}
+.encourage-card{background:linear-gradient(135deg,#fff,#ffe5e9);text-align:center}
+.quote{font-size:20px;line-height:1.35;margin:12px auto;color:#3f2e26;max-width:310px}
+.swirl{font-size:32px;color:var(--gold);letter-spacing:.2em}
+h1.script{font-size:42px;margin:0;text-align:center;line-height:1;color:#3f2e26}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#6f5544;margin:0 0 14px}
+.page-head{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:10px 0 16px}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stats-grid.wide{margin:12px 0}
+.stat{background:#fffaf2;border:1px solid var(--line);border-radius:18px;padding:14px 8px;text-align:center;box-shadow:0 8px 18px rgba(94,58,25,.08)}
+.stat strong{display:block;font-size:28px;color:#8a5b22}
+.stat span{display:block;font-size:10px;text-transform:uppercase;color:#8f6c55;font-weight:800}
+.progress-card{text-align:center}
+.ring{width:190px;height:190px;margin:4px auto;border-radius:50%;display:flex;align-items:center;justify-content:center;background:conic-gradient(var(--pink) var(--progress,60%),#f7e7dc 0);padding:16px}
+.ring>div{width:100%;height:100%;border-radius:50%;background:#fffaf2;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ring span{font-size:13px;color:var(--muted)}.ring strong{font-size:42px}.ring small{font-size:24px;color:var(--gold)}
+.filters{display:flex;gap:10px;overflow:auto;padding:6px 0 12px}
+.filter{border:1px solid var(--line);background:#fffaf2;color:#735744;border-radius:14px;padding:11px 18px;font-weight:700}
+.filter.active{background:var(--pink);color:white;border-color:var(--pink)}
+.exam-list{display:grid;gap:12px}
+.exam-card{display:grid;grid-template-columns:70px 1fr 46px;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:13px;box-shadow:var(--shadow)}
+.datebox{background:#ffe8e2;border-radius:18px;text-align:center;padding:10px 6px;color:#9b573a}
+.datebox b{display:block;font-size:28px;line-height:1}.datebox span{font-size:11px;font-weight:800;text-transform:uppercase}
+.exam-card h3{font-size:17px;margin:0 0 7px}.exam-card p{font-size:14px;margin:0 0 4px;color:#5d4638}.exam-card small{color:#8f6c55;font-weight:700}
+.subject-icon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#ffe1df;color:#8b5e40;font-size:22px}
+.completed{opacity:.58}.completed h3{text-decoration:line-through}
+.bottom-note{text-align:center;font-size:24px;color:var(--pink);margin:22px 18px}
+.motivation-card{text-align:center;background:linear-gradient(135deg,#fff,#ffe8ee);padding:42px 24px}
+.heart{font-size:56px;color:var(--gold)}
+.motivation-card p{font-size:27px;line-height:1.3;margin:14px 0}
+.reminder-card{text-align:center}.reminder-card p:last-child{font-size:19px;line-height:1.35;margin:6px 0}
+.chart{height:220px;border-left:1px solid #e7d5bc;border-bottom:1px solid #e7d5bc;display:flex;align-items:end;gap:18px;padding:12px 12px 0;margin-top:12px}
+.bar{flex:1;background:linear-gradient(180deg,#f09aad,#ffe2e7);border-radius:12px 12px 0 0}
+.tip-card{display:flex;gap:12px;align-items:center;background:#ffe9e4}.tip-card span{font-size:34px;color:var(--gold)}.tip-card p{margin:0;line-height:1.35}
+label{display:block;font-size:13px;font-weight:800;color:#7d5b45;margin:12px 0}
+input{width:100%;border:1px solid var(--line);border-radius:14px;background:#fffaf2;padding:13px;font-size:16px;color:var(--brown);margin-top:6px}
+button{cursor:pointer}
+.form-card button{width:100%;border:0;border-radius:16px;padding:14px;margin-top:10px;background:var(--pink);color:white;font-weight:900;font-size:15px}
+.form-card button.soft{background:#fff1cf;color:#77562c;border:1px solid #f0d49b}
+.form-card button.danger{background:#fff0f0;color:#9c4040;border:1px solid #f0c4c4}
+.nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(480px,100%);display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,250,242,.96);border-top:1px solid var(--line);padding:8px 8px max(8px,env(safe-area-inset-bottom));backdrop-filter:blur(14px)}
+.nav button{border:0;background:transparent;color:#8b735f;font-size:10px;font-weight:700;padding:4px 0}
+.nav button span{display:block;font-size:22px;margin-bottom:2px}.nav button.active{color:var(--pink)}
+@media(min-width:700px){body{padding:28px}.app{border-radius:44px;min-height:900px}}
+
+/* Full timetable update */
+.exam-card{grid-template-columns:70px 1fr 46px;align-items:flex-start}
+.exam-card small{display:block;margin-top:4px;line-height:1.25}
+.exam-card .warmup{color:#b26b7c}
+.study-row{background:#f1eee9}
+.study-row h3{letter-spacing:.03em;color:#6f5544}
